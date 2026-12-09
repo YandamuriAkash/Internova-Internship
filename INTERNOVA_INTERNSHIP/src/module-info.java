@@ -1,8 +1,0 @@
-/**
- * 
- */
-/**
- * 
- */
-module INTERNOVA_INTERNSHIP {
-}
